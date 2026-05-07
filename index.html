@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Contacto con QR</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Libreria QRCode.js para generar codigos QR -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Contenedor principal del formulario -->
+<div class="container">
+  <h2>Contacto</h2>
+
+  <input type="text" id="nombre" placeholder="Nombre completo">
+  <input type="tel" id="telefono" placeholder="Teléfono">
+  <input type="email" id="email" placeholder="Correo">
+
+  <div class="error" id="error"></div>
+
+  <button id="btnGenerar">Generar QR</button>
+
+  <div id="qr"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
